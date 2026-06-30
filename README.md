@@ -109,16 +109,3 @@ The dashboard has a time-cursor slider that scrubs through the real
 the current flare status, the 15/30/60-minute forecast, any alerts, the
 live chart with candidate-flare markers, and a SHAP breakdown of what drove
 the nowcasting prediction.
-
-## How to pitch it to judges
-
-Don't sell it as "solar flare prediction." Sell it as:
-
-> AI-powered Space Weather Early Warning System using real X-ray
-> observations from Aditya-L1, India's first dedicated solar mission.
-
-Then show, in order: live detection → SHAP explanation of *why* → forecast
-probabilities → an alert firing → the automated flare database. Be upfront
-about the two caveats above when asked — judges respect "here's what's real
-data and here's what's a documented placeholder" far more than a system
-that quietly hides its gaps.
