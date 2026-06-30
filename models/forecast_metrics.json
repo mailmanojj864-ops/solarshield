@@ -1,0 +1,27 @@
+{
+  "per_horizon": {
+    "15min": {
+      "roc_auc": 0.7159360462679687,
+      "precision": 0.5795148247978437,
+      "recall": 0.40186915887850466,
+      "positive_rate_test": 0.37491241097450256
+    },
+    "30min": {
+      "roc_auc": 0.7856662676876157,
+      "precision": 0.7256317689530686,
+      "recall": 0.9359720605355064,
+      "positive_rate_test": 0.601962149143219
+    },
+    "60min": {
+      "roc_auc": 0.8675013511079084,
+      "precision": 0.8682228915662651,
+      "recall": 0.9746407438715131,
+      "positive_rate_test": 0.8290119171142578
+    }
+  },
+  "n_sequences_total": 7135,
+  "n_train": 5708,
+  "n_test": 1427,
+  "final_train_loss": 0.4828205406665802,
+  "final_val_loss": 0.46579447388648987
+}

@@ -1,0 +1,10 @@
+astropy
+pandas
+numpy
+pyarrow
+xgboost
+scikit-learn
+shap
+tensorflow
+streamlit
+plotly
